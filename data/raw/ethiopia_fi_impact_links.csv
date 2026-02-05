@@ -1,0 +1,15 @@
+link_id,parent_id,pillar,related_indicator,impact_direction,impact_magnitude,lag_months,evidence_basis,confidence,notes
+1,32,access,ACC_MM_ACCOUNT,positive,high,6,ethiopia_observed,high,Telebirr launch drove mobile money adoption
+2,32,access,ACC_OWNERSHIP,positive,medium,12,ethiopia_observed,medium,Some mobile money users were previously unbanked
+3,32,usage,USG_DIGITAL_PAYMENT,positive,high,9,ethiopia_observed,high,Enabled digital P2P and merchant payments
+4,35,access,ACC_MM_ACCOUNT,positive,medium,6,ethiopia_observed,high,M-Pesa added competitive pressure and choice
+5,35,usage,USG_DIGITAL_PAYMENT,positive,medium,9,comparable_country,medium,Kenya M-Pesa showed similar patterns
+6,34,usage,USG_DIGITAL_PAYMENT,positive,medium,3,ethiopia_observed,high,Interoperability increased transaction convenience
+7,31,access,ACC_MM_ACCOUNT,positive,medium,6,regulatory_theory,medium,Regulatory clarity enabled market entry
+8,36,access,ACC_OWNERSHIP,positive,low,24,policy_framework,medium,NFIS-II coordination effect
+9,36,usage,USG_DIGITAL_PAYMENT,positive,low,24,policy_framework,medium,NFIS-II multi-stakeholder approach
+10,37,access,ACC_OWNERSHIP,positive,low,18,comparable_country,low,Digital ID reduces account opening friction (India evidence)
+11,38,access,ACC_OWNERSHIP,positive,low,12,comparable_country,medium,Agent banking expands access (Kenya evidence)
+12,39,usage,USG_DIGITAL_PAYMENT,positive,medium,6,infrastructure_theory,high,Network coverage enables mobile payments
+13,40,usage,USG_DIGITAL_PAYMENT,positive,medium,6,ethiopia_observed,medium,QR payments reduce merchant payment barriers
+14,40,enabler,INFRA_POS_DENSITY,positive,high,3,direct_relationship,high,QR codes function as virtual POS
